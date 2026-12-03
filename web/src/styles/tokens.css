@@ -1,0 +1,42 @@
+/* W3C DTCG 2025.10 3-tier token architecture: Primitives -> Semantic Aliases -> Component Overrides */
+:root {
+  color-scheme: dark;
+
+  /* Tier 1: Primitives (referenced only via semantic aliases) */
+  --primitive-ink-950: oklch(0.12 0.01 255);
+  --primitive-ink-900: oklch(0.155 0.012 255);
+  --primitive-ink-850: oklch(0.19 0.014 255);
+  --primitive-ink-700: oklch(0.29 0.016 255);
+  --primitive-ink-400: oklch(0.71 0.015 255);
+  --primitive-ink-50: oklch(0.955 0.008 90);
+
+  --primitive-copper-500: oklch(0.74 0.16 58);
+  --primitive-copper-600: oklch(0.66 0.16 54);
+  --primitive-emerald-500: oklch(0.74 0.15 155);
+  --primitive-crimson-500: oklch(0.68 0.18 22);
+
+  /* Tier 2: Semantic Aliases */
+  --surface-canvas: var(--primitive-ink-950);
+  --surface-panel: var(--primitive-ink-900);
+  --surface-elevated: var(--primitive-ink-850);
+  --surface-accent-tint: color-mix(in oklch, var(--primitive-copper-500) 14%, transparent);
+  --surface-ok-tint: color-mix(in oklch, var(--primitive-emerald-500) 14%, transparent);
+  --surface-danger-tint: color-mix(in oklch, var(--primitive-crimson-500) 14%, transparent);
+
+  --text-primary: var(--primitive-ink-50);
+  --text-secondary: var(--primitive-ink-400);
+  --text-on-accent: oklch(0.13 0.02 55);
+  --text-ok: var(--primitive-emerald-500);
+  --text-danger: var(--primitive-crimson-500);
+
+  --border-subtle: var(--primitive-ink-700);
+  --border-accent: color-mix(in oklch, var(--primitive-copper-500) 55%, var(--primitive-ink-700));
+  --accent-primary: var(--primitive-copper-500);
+  --accent-hover: var(--primitive-copper-600);
+
+  /* Tier 3: Component Overrides & Geometry (concentric radii: child <= parent) */
+  --radius-panel: 14px;
+  --radius-card: 10px;
+  --radius-control: 8px;
+  --header-block-size: 4.5rem;
+}

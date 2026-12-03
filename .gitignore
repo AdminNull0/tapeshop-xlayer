@@ -1,0 +1,19 @@
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+contracts/node_modules/
+web/node_modules/
+
+# Build & Cache Artifacts
+contracts/cache/
+contracts/artifacts/
+contracts/typechain-types/
+web/dist/
+web/.vite/
+*.tsbuildinfo
+*.log
+.DS_Store

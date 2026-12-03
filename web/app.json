@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "TapeShop",
+    "slug": "tapeshop-xlayer",
+    "owner": "admin.null0",
+    "extra": {
+      "eas": {
+        "projectId": "85b65555-6e9b-476c-a712-d5454d6269c9"
+      }
+    }
+  }
+}

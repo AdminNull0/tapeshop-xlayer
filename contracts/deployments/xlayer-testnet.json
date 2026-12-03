@@ -1,0 +1,29 @@
+{
+  "chainId": 1952,
+  "network": "X Layer Testnet",
+  "rpcUrl": "https://testrpc.xlayer.tech",
+  "explorerUrl": "https://www.oklink.com/xlayer-test",
+  "deployer": "0xecE4B79Caa39241C69859196d8Fc295520b4bB03",
+  "deployedAt": "2026-12-03T04:36:49.797Z",
+  "contracts": {
+    "TapeDeWebSiteStore": {
+      "address": "0x130dc42917462e83e0e5606d21f2fabdb62c1711",
+      "deployTx": "0x29f7dcfe475d942b86d98d57f1ed5aa014fe0df6be223a5e74a8df90cccd015e"
+    },
+    "TapeShopCheckout": {
+      "address": "0xadcb3031ce020e7c3269e76d70bd0dd45525ce8f",
+      "deployTx": "0x803e72b8ed59c9bba98e9a853ec84189b24a6be391565c786c16ad20ee43f591"
+    }
+  },
+  "proofs": {
+    "slug": "tapeshop-genesis-5939",
+    "shopId": 2,
+    "dewebSha256": "96d1066882266eb852cee4f2c31dd9ad9a0fde050034884048db77b668f513da",
+    "dewebByteSize": 5718,
+    "registerShopTx": "0xa94a78e87ea3917f97dab33ef89723691c5c928b359eda51a359b281c7924017",
+    "publishDeWebTx": "0xbeb5e9050553813e14f1d92911b8429f91f3914699f4e59e4c8e5d73a4666227",
+    "addItemTx": "0xa626b323c849d3cd7f7c666c23dcbed7bb9436832e6fb352f1a9b9fad1003109",
+    "buyItemTx": "0x6fdae84dfab4fceabf0a2b7549507216c2c788dd068b9e137a52d7af16197942",
+    "withdrawEarningsTx": "0x68c8525af7b84ce749192d9247ec956937746501803d9b0ab228db8142e3e5d6"
+  }
+}
